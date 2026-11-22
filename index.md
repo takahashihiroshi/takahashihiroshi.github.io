@@ -1,6 +1,6 @@
 ---
 markdown: kramdown
-theme: jekyll-theme-midnight
+theme: jekyll-theme-cayman
 title: Hiroshi Takahashi
 description: Researcher at NTT
 ---
