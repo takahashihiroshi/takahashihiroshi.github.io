@@ -1,7 +1,9 @@
 ---
 ---
 
-// Preserve Cayman's layout and typography; customize only its colors.
+// Dark palette. Change these values to customize the site's colors.
+$page-bg-color: #10161f;
+$header-heading-color: #f0f6fc;
 $header-bg-color: #14352f;
 $header-bg-color-secondary: #16263d;
 $section-headings-color: #7ee2b8;
@@ -11,15 +13,28 @@ $blockquote-text-color: #a5b1bd;
 $code-bg-color: #1b2531;
 $code-text-color: #d2e2f3;
 $border-color: #364454;
-$table-border-color: #364454;
-$hr-border-color: #364454;
+$table-border-color: $border-color;
+$hr-border-color: $border-color;
 
+// Set Cayman's color variables before importing its standard styles.
+// Layout, typography, spacing, and responsive behavior stay with the theme.
 @import "jekyll-theme-cayman";
 
 html {
   color-scheme: dark;
+  background-color: $page-bg-color;
 }
 
 body {
-  background-color: #10161f;
+  background-color: $page-bg-color;
+}
+
+.project-tagline {
+  color: $body-text-color;
+  opacity: 1;
+}
+
+a:focus-visible {
+  outline: 2px solid $body-link-color;
+  outline-offset: 3px;
 }
