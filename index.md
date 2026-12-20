@@ -8,6 +8,10 @@ description: Researcher at NTT
 
 ## International Conferences
 
+1. **Relative Density Ratio Optimization for Stable and Statistically Consistent Model Alignment**,  
+  **Hiroshi Takahashi**, Tomoharu Iwata, Atsutoshi Kumagai, Sekitoshi Kanai, Masanori Yamada, Kosuke Nishida, Kazutoshi Shinoda,  
+  ICLR, 2027.  
+  [[paper]](https://openreview.net/forum?id=xpyqgmB13B) [[arXiv]](https://arxiv.org/abs/2604.04410) [[code]](https://github.com/takahashihiroshi/rdro)
 1. **Flowchart-Based Decision Making with Large Language Models**,  
   Yuuki Yamanaka, **Hiroshi Takahashi**, Tomoya Yamashita,  
   Findings of ACL, 2025.  
@@ -74,10 +78,6 @@ description: Researcher at NTT
 
 ## Preprints
 
-1. **Relative Density Ratio Optimization for Stable and Statistically Consistent Model Alignment**,  
-  **Hiroshi Takahashi**, Tomoharu Iwata, Atsutoshi Kumagai, Sekitoshi Kanai, Masanori Yamada, Kosuke Nishida, Kazutoshi Shinoda,  
-  arXiv:2604.04410, 2026.  
-  [[arXiv]](https://arxiv.org/abs/2604.04410) [[code]](https://github.com/takahashihiroshi/rdro)
 1. **Test-Time Alignment of LLMs via Sampling-Based Optimal Control in pre-logit space**,  
   Sekitoshi Kanai, Tsukasa Yoshida, **Hiroshi Takahashi**, Haru Kuroki, Kazumune Hashimoto,  
   arXiv:2510.26219, 2025.  
