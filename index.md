@@ -33,7 +33,7 @@ description: Researcher at NTT
   NeurIPS, 2024.  
   [[paper]](https://openreview.net/forum?id=yOe6ajdslI)
 1. **One-vs-the-Rest Loss to Focus on Important Samples in Adversarial Training**,
-  Sekitoshi Kanai, Shin’Ya Yamaguchi, Masanori Yamada, **Hiroshi Takahashi**i, Kentaro Ohno, Yasutoshi Ida,  
+  Sekitoshi Kanai, Shin’Ya Yamaguchi, Masanori Yamada, **Hiroshi Takahashi**, Kentaro Ohno, Yasutoshi Ida,  
   ICML, 2023.  
   [[paper]](https://proceedings.mlr.press/v202/kanai23a.html) [[arXiv]](https://arxiv.org/abs/2207.10283)
 1. **Meta-learning for Robust Anomaly Detection**,  
