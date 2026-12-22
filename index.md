@@ -32,7 +32,7 @@ description: Researcher at NTT
   Atsutoshi Kumagai, Tomoharu Iwata, **Hiroshi Takahashi**, Taishi Nishiyama, Yasuhiro Fujiwara,  
   NeurIPS, 2024.  
   [[paper]](https://openreview.net/forum?id=yOe6ajdslI)
-1. **One-vs-the-Rest Loss to Focus on Important Samples in Adversarial Training**,
+1. **One-vs-the-Rest Loss to Focus on Important Samples in Adversarial Training**,  
   Sekitoshi Kanai, Shin’Ya Yamaguchi, Masanori Yamada, **Hiroshi Takahashi**, Kentaro Ohno, Yasutoshi Ida,  
   ICML, 2023.  
   [[paper]](https://proceedings.mlr.press/v202/kanai23a.html) [[arXiv]](https://arxiv.org/abs/2207.10283)
@@ -65,12 +65,12 @@ description: Researcher at NTT
 
 1. **Deep Positive-Unlabeled Anomaly Detection for Contaminated Unlabeled Data**,  
   **Hiroshi Takahashi**, Tomoharu Iwata, Atsutoshi Kumagai, Yuuki Yamanaka,  
-  Neurocomputing, 2026, 135134.  
+  Neurocomputing, 2027, 707, 135134.  
   [[paper]](https://doi.org/10.1016/j.neucom.2026.135134) [[arXiv]](https://arxiv.org/abs/2405.18929) [[code]](https://github.com/takahashihiroshi/pusvdd) [[poster (Japanese)]](./posters/IBIS2024.pdf)
 1. **Relationship Between Nonsmoothness in Adversarial Training, Constraints of Attacks, and Flatness in the Input Space**,  
   Sekitoshi Kanai, Masanori Yamada, **Hiroshi Takahashi**, Yuki Yamanaka, Yasutoshi Ida,  
   IEEE Transactions on Neural Networks and Learning Systems, 2024, 35(8), 10817–10831.  
-  [[paper]](https://doi.org/10.1109/TNNLS.2023.3244172)
+  [[paper]](https://doi.org/10.1109/TNNLS.2023.3244172) [[arXiv]](https://arxiv.org/abs/2103.01400)
 1. **Student-t Variational Autoencoder for Robust Multivariate Density Estimation**,  
   **Hiroshi Takahashi**, Tomoharu Iwata, Yuki Yamanaka, Masanori Yamada, Satoshi Yagi, Hisashi Kashima,  
   Transactions of the Japanese Society for Artificial Intelligence, 2021, 36(3), A-KA4_1–9. (in Japanese)  
@@ -78,14 +78,10 @@ description: Researcher at NTT
 
 ## Preprints
 
-1. **Test-Time Alignment of LLMs via Sampling-Based Optimal Control in pre-logit space**,  
+1. **Test-time reward-guided alignment of language models by importance sampling on pre-logit space**,  
   Sekitoshi Kanai, Tsukasa Yoshida, **Hiroshi Takahashi**, Haru Kuroki, Kazumune Hashimoto,  
   arXiv:2510.26219, 2025.  
   [[arXiv]](https://arxiv.org/abs/2510.26219)
-1. **Smoothness Analysis of Loss Functions of Adversarial Training**,  
-  Sekitoshi Kanai, Masanori Yamada, **Hiroshi Takahashi**, Yuki Yamanaka, Yasutoshi Ida,  
-  arXiv:2103.01400, 2021.  
-  [[arXiv]](https://arxiv.org/abs/2103.01400)
 1. **Adversarial Training Makes Weight Loss Landscape Sharper in Logistic Regression**,  
   Masanori Yamada, Sekitoshi Kanai, Tomoharu Iwata, Tomokatsu Takahashi, Yuki Yamanaka, **Hiroshi Takahashi**, Atsutoshi Kumagai,  
   arXiv:2102.02950, 2021.  
